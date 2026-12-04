@@ -1,0 +1,146 @@
+[
+  {
+    "date": "2026-12-04",
+    "time": "00:00",
+    "price": 0.48,
+    "export_price": 0.29
+  },
+  {
+    "date": "2026-12-04",
+    "time": "01:00",
+    "price": 0.47,
+    "export_price": 0.28
+  },
+  {
+    "date": "2026-12-04",
+    "time": "02:00",
+    "price": 0.47,
+    "export_price": 0.28
+  },
+  {
+    "date": "2026-12-04",
+    "time": "03:00",
+    "price": 0.46,
+    "export_price": 0.27
+  },
+  {
+    "date": "2026-12-04",
+    "time": "04:00",
+    "price": 0.44,
+    "export_price": 0.26
+  },
+  {
+    "date": "2026-12-04",
+    "time": "05:00",
+    "price": 0.45,
+    "export_price": 0.26
+  },
+  {
+    "date": "2026-12-04",
+    "time": "06:00",
+    "price": 0.5,
+    "export_price": 0.3
+  },
+  {
+    "date": "2026-12-04",
+    "time": "07:00",
+    "price": 0.79,
+    "export_price": 0.54
+  },
+  {
+    "date": "2026-12-04",
+    "time": "08:00",
+    "price": 0.94,
+    "export_price": 0.67
+  },
+  {
+    "date": "2026-12-04",
+    "time": "09:00",
+    "price": 0.94,
+    "export_price": 0.67
+  },
+  {
+    "date": "2026-12-04",
+    "time": "10:00",
+    "price": 0.93,
+    "export_price": 0.66
+  },
+  {
+    "date": "2026-12-04",
+    "time": "11:00",
+    "price": 0.84,
+    "export_price": 0.59
+  },
+  {
+    "date": "2026-12-04",
+    "time": "12:00",
+    "price": 0.79,
+    "export_price": 0.54
+  },
+  {
+    "date": "2026-12-04",
+    "time": "13:00",
+    "price": 0.83,
+    "export_price": 0.58
+  },
+  {
+    "date": "2026-12-04",
+    "time": "14:00",
+    "price": 0.87,
+    "export_price": 0.61
+  },
+  {
+    "date": "2026-12-04",
+    "time": "15:00",
+    "price": 0.96,
+    "export_price": 0.68
+  },
+  {
+    "date": "2026-12-04",
+    "time": "16:00",
+    "price": 0.99,
+    "export_price": 0.71
+  },
+  {
+    "date": "2026-12-04",
+    "time": "17:00",
+    "price": 0.94,
+    "export_price": 0.66
+  },
+  {
+    "date": "2026-12-04",
+    "time": "18:00",
+    "price": 0.92,
+    "export_price": 0.65
+  },
+  {
+    "date": "2026-12-04",
+    "time": "19:00",
+    "price": 0.84,
+    "export_price": 0.59
+  },
+  {
+    "date": "2026-12-04",
+    "time": "20:00",
+    "price": 0.66,
+    "export_price": 0.43
+  },
+  {
+    "date": "2026-12-04",
+    "time": "21:00",
+    "price": 0.54,
+    "export_price": 0.34
+  },
+  {
+    "date": "2026-12-04",
+    "time": "22:00",
+    "price": 0.5,
+    "export_price": 0.31
+  },
+  {
+    "date": "2026-12-04",
+    "time": "23:00",
+    "price": 0.46,
+    "export_price": 0.27
+  }
+]
