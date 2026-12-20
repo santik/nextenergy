@@ -1,153 +1,9 @@
 {
   "meta": {
-    "fetch_time": "2026-12-19T15:57:38.724236",
-    "today": "2026-12-19"
+    "fetch_time": "2026-12-20T10:57:27.869011",
+    "today": "2026-12-20"
   },
   "prices": [
-    {
-      "date": "2026-12-19",
-      "time": "00:00",
-      "price": 0.26,
-      "export_price": 0.11
-    },
-    {
-      "date": "2026-12-19",
-      "time": "01:00",
-      "price": 0.26,
-      "export_price": 0.11
-    },
-    {
-      "date": "2026-12-19",
-      "time": "02:00",
-      "price": 0.26,
-      "export_price": 0.1
-    },
-    {
-      "date": "2026-12-19",
-      "time": "03:00",
-      "price": 0.25,
-      "export_price": 0.09
-    },
-    {
-      "date": "2026-12-19",
-      "time": "04:00",
-      "price": 0.24,
-      "export_price": 0.09
-    },
-    {
-      "date": "2026-12-19",
-      "time": "05:00",
-      "price": 0.24,
-      "export_price": 0.09
-    },
-    {
-      "date": "2026-12-19",
-      "time": "06:00",
-      "price": 0.24,
-      "export_price": 0.09
-    },
-    {
-      "date": "2026-12-19",
-      "time": "07:00",
-      "price": 0.25,
-      "export_price": 0.1
-    },
-    {
-      "date": "2026-12-19",
-      "time": "08:00",
-      "price": 0.26,
-      "export_price": 0.1
-    },
-    {
-      "date": "2026-12-19",
-      "time": "09:00",
-      "price": 0.27,
-      "export_price": 0.11
-    },
-    {
-      "date": "2026-12-19",
-      "time": "10:00",
-      "price": 0.27,
-      "export_price": 0.11
-    },
-    {
-      "date": "2026-12-19",
-      "time": "11:00",
-      "price": 0.27,
-      "export_price": 0.11
-    },
-    {
-      "date": "2026-12-19",
-      "time": "12:00",
-      "price": 0.28,
-      "export_price": 0.13
-    },
-    {
-      "date": "2026-12-19",
-      "time": "13:00",
-      "price": 0.29,
-      "export_price": 0.13
-    },
-    {
-      "date": "2026-12-19",
-      "time": "14:00",
-      "price": 0.3,
-      "export_price": 0.14
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "price": 0.31,
-      "export_price": 0.14
-    },
-    {
-      "date": "2026-12-19",
-      "time": "16:00",
-      "price": 0.32,
-      "export_price": 0.16
-    },
-    {
-      "date": "2026-12-19",
-      "time": "17:00",
-      "price": 0.33,
-      "export_price": 0.16
-    },
-    {
-      "date": "2026-12-19",
-      "time": "18:00",
-      "price": 0.32,
-      "export_price": 0.16
-    },
-    {
-      "date": "2026-12-19",
-      "time": "19:00",
-      "price": 0.32,
-      "export_price": 0.15
-    },
-    {
-      "date": "2026-12-19",
-      "time": "20:00",
-      "price": 0.31,
-      "export_price": 0.15
-    },
-    {
-      "date": "2026-12-19",
-      "time": "21:00",
-      "price": 0.31,
-      "export_price": 0.14
-    },
-    {
-      "date": "2026-12-19",
-      "time": "22:00",
-      "price": 0.31,
-      "export_price": 0.14
-    },
-    {
-      "date": "2026-12-19",
-      "time": "23:00",
-      "price": 0.29,
-      "export_price": 0.13
-    },
     {
       "date": "2026-12-20",
       "time": "00:00",
@@ -295,7 +151,7 @@
   ],
   "gas": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "price": 1.66
     }
   ]
